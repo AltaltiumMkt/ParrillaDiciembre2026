@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parrilla Altaltium Diciembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+/* Diseño: cabecera negra con acento teal, contenido en blanco y gris perla. Calendario arriba, piezas con guion desplegable abajo. */
+:root{--ink:#000;--teal:#52BEC0;--cyan:#00FFFF;--graphite:#3B3B3B;--mist:#EBEBEE;--line:#DFDFE1;--paper:#fff;
+--display:"Playfair Display",Georgia,serif;--body:"Montserrat","Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{color-scheme:light;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+a{color:var(--ink);text-underline-offset:3px;text-decoration-color:var(--teal);text-decoration-thickness:2px}
+a:hover{background:var(--teal)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;box-shadow:0 0 0 5px var(--teal)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+h1,h2,h3{text-wrap:balance;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* cabecera */
+.top{background:var(--ink);color:#fff;padding:40px 0 0}
+.slogan{margin:0 0 14px;color:var(--teal);font-weight:600;letter-spacing:.32em;font-size:12px;text-transform:uppercase}
+.top h1{font-size:clamp(30px,5.2vw,52px);font-weight:700;line-height:1.08}
+.top .sub{font-family:var(--display);font-style:italic;font-size:clamp(18px,2.4vw,24px);color:#d6d6d8;margin:14px 0 0;max-width:46ch}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#2a2a2a;margin:32px 0 0;border:1px solid #2a2a2a}
+.stat{background:var(--ink);padding:16px}
+.stat b{display:block;font-size:clamp(26px,4vw,40px);line-height:1;color:var(--teal);font-weight:700;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:6px;font-size:13px;color:#cfcfd2}
+.nav{display:flex;flex-wrap:wrap;gap:4px 20px;padding:16px 0 18px}
+.nav a{color:#fff;font-size:13px;font-weight:500;text-decoration:none;border-bottom:2px solid transparent;padding:4px 0}
+.nav a:hover{background:none;border-bottom-color:var(--teal)}
+
+/* secciones */
+section{padding:56px 0 8px}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+.sh .no{font-size:clamp(44px,8vw,76px);font-weight:700;line-height:.9;color:var(--line);font-variant-numeric:tabular-nums}
+.sh h2{font-size:clamp(22px,3.2vw,30px);font-weight:700}
+.lead{max-width:68ch;color:var(--graphite);margin:6px 0 24px}
+
+/* criterios */
+.crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin:0 0 28px}
+.crit div{background:var(--mist);padding:16px 18px}
+.crit b{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.crit p{margin:0;font-size:14.5px;color:var(--graphite)}
+.assume{border-left:6px solid var(--teal);background:var(--mist);padding:14px 18px;font-size:14.5px;max-width:78ch;margin:0 0 28px}
+.rhythm{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}
+.rhythm li{border:1px solid var(--line);padding:10px 14px;display:grid;gap:2px;font-size:14px}
+.rhythm b{font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.rhythm span{color:var(--graphite)}
+
+/* calendario */
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.tools .lab{font-size:13px;font-weight:600;margin-right:4px}
+button{font:inherit}
+.btn{min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-size:14px;font-weight:600;cursor:pointer}
+.btn[aria-pressed="true"]{background:var(--ink);color:#fff}
+.btn:hover{background:var(--teal);color:var(--ink)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.dow{background:var(--ink);color:#fff;text-align:center;font-size:12px;font-weight:600;padding:8px 0;letter-spacing:.08em;text-transform:uppercase}
+.day{background:var(--paper);min-height:104px;padding:6px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.day.wk{background:#f7f7f8}
+.day.off{background:var(--mist);color:#7d7d82}
+.day .dn{font-size:13px;font-weight:700;font-variant-numeric:tabular-nums}
+.chip{display:flex;gap:6px;align-items:baseline;padding:5px 6px;font-size:12px;line-height:1.25;text-decoration:none;min-width:0}
+.chip b{font-weight:700;font-variant-numeric:tabular-nums}
+.chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.chip.reel{background:var(--teal);color:var(--ink)}
+.chip.car{background:var(--ink);color:#fff}
+.chip.reel:hover{background:var(--cyan)}
+.chip.car:hover{background:var(--graphite)}
+.note{font-size:11px;line-height:1.25;color:var(--graphite);border-top:1px dashed var(--line);padding-top:4px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin:14px 0 0;font-size:13.5px;align-items:center}
+.legend i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px}
+.i-reel{background:var(--teal)}.i-car{background:var(--ink)}
+.dates{margin:12px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 20px;font-size:13.5px;color:var(--graphite)}
+
+/* piezas */
+.piece{border:1px solid var(--line);border-left:8px solid var(--ink);margin:0 0 16px;background:var(--paper)}
+.piece.reel{border-left-color:var(--teal)}
+.ph{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0}
+.pd{background:var(--ink);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 8px;text-align:center}
+.dd{font-size:38px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.dw{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-top:4px;font-weight:600}
+.tt{margin-top:8px;font-size:13px;font-variant-numeric:tabular-nums;border-top:1px solid #3b3b3b;padding-top:6px;width:100%}
+.pt{padding:16px 18px;min-width:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}
+.tag{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 8px;line-height:1.4}
+.fmt-reel{background:var(--teal);color:var(--ink)}
+.fmt-car{background:var(--ink);color:#fff}
+.l-res,.l-ren,.l-out,.l-sol,.l-mic,.l-evt{border:1.5px solid var(--ink);background:var(--paper);color:var(--ink)}
+.l-ren{background:var(--mist)}
+.l-out{background:var(--graphite);color:#fff;border-color:var(--graphite)}
+.l-sol{background:var(--paper)}
+.l-mic{background:var(--mist)}
+.l-evt{background:var(--teal);border-color:var(--ink)}
+.code{margin-left:auto;font-size:12px;font-weight:700;color:var(--graphite);font-variant-numeric:tabular-nums}
+.pt h3{font-size:clamp(18px,2.4vw,22px);font-weight:700;line-height:1.25}
+.pt p{margin:8px 0 0;font-size:14.5px;max-width:72ch}
+.pt p b,.cap b,.scene b,.flag b,.angle b,.meta b{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--graphite);margin-bottom:1px;font-weight:700}
+.hook{font-family:var(--display);font-style:italic;font-size:17px!important}
+.hook b{font-family:var(--body);font-style:normal}
+details>summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;gap:10px;padding:0 18px;border-top:1px solid var(--line);background:var(--mist);font-weight:700;font-size:14px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"";width:9px;height:9px;border-right:3px solid var(--ink);border-bottom:3px solid var(--ink);transform:rotate(-45deg);transition:transform .15s}
+details[open]>summary::before{transform:rotate(45deg)}
+details>summary:hover{background:var(--teal)}
+.body{padding:8px 18px 20px;border-top:1px solid var(--line)}
+.meta{font-size:14px;color:var(--graphite);margin:12px 0}
+.scene{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.tm{font-weight:700;font-variant-numeric:tabular-nums;font-size:14px}
+.sc p{margin:0 0 8px;font-size:14.5px}
+.sc p:last-child{margin:0}
+.sc p:nth-child(3){font-weight:600}
+.slides{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.slides li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.slides .n{font-size:30px;font-weight:700;line-height:1;color:var(--line);font-variant-numeric:tabular-nums}
+.slides li div b{display:block;font-size:15px;text-transform:none;letter-spacing:0;color:var(--ink);margin:0 0 2px}
+.slides li p{margin:0;font-size:14.5px;color:var(--graphite)}
+.slides li.last{background:var(--ink);color:#fff;padding:12px;margin-top:4px;border:0}
+.slides li.last .n{color:var(--teal)}
+.slides li.last b,.slides li.last p{color:#fff}
+.cap{margin-top:16px;padding:14px 16px;background:var(--mist)}
+.cap p{margin:0 0 10px;font-size:14.5px}
+.captext{display:block;max-width:76ch}
+.copy{min-height:44px;padding:8px 14px;border:2px solid var(--ink);background:var(--paper);font-weight:600;font-size:13.5px;cursor:pointer}
+.copy:hover{background:var(--teal)}
+.flag{margin:14px 0 0;padding:12px 16px;border:2px solid var(--ink);border-left:8px solid var(--teal);font-size:14px}
+.flag b{display:inline-block;margin:0 8px 0 0}
+.srch{margin:16px 0 4px;font-size:14px}
+.srcs{margin:4px 0 0;padding-left:18px;font-size:13.5px}
+.srcs li{margin:3px 0}
+
+/* temas */
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px}
+.topic{border:1px solid var(--line);padding:18px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;background:var(--paper)}
+.tn{font-size:40px;font-weight:700;line-height:1;color:var(--teal);font-variant-numeric:tabular-nums}
+.topic h3{font-size:18px;line-height:1.25}
+.tmeta{margin:8px 0;font-size:13px;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;color:var(--graphite)}
+.data{margin:0;padding-left:18px;font-size:14.5px}
+.data li{margin:4px 0}
+.angle{margin:12px 0 0;font-size:14.5px}
+.angle b{display:block}
+details.mini{margin-top:10px}
+details.mini>summary{min-height:40px;padding:0 12px;border:1px solid var(--line);font-size:13px}
+details.mini .srcs{padding:10px 12px 4px 30px}
+
+/* tablas */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);margin:0 0 24px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px}
+th{background:var(--ink);color:#fff;text-align:left;font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:10px 12px}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+table.bad th{background:var(--graphite)}
+h4{font-size:15px;margin:22px 0 8px;font-weight:700}
+.plain{max-width:80ch;padding-left:20px}
+.plain li{margin:8px 0;font-size:15px}
+
+/* pie */
+.foot{margin-top:64px;background:var(--teal);color:var(--ink);padding:18px 0}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;font-size:13px;font-weight:600}
+.foot .sl{letter-spacing:.28em;text-transform:uppercase;font-weight:700}
+
+@media (max-width:720px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .day{min-height:64px;padding:4px}
+  .chip{padding:4px;justify-content:center}
+  .chip span,.note{display:none}
+  .ph{grid-template-columns:76px minmax(0,1fr)}
+  .dd{font-size:30px}
+  .pt{padding:14px}
+  .scene{grid-template-columns:1fr}
+  .body{padding:8px 14px 18px}
+  .slides li{grid-template-columns:40px minmax(0,1fr)}
+  .slides .n{font-size:24px}
+  .topic{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <p class="slogan">La llave de tu futuro</p>
+    <h1>Parrilla de contenido<br>Diciembre 2026</h1>
+    <p class="sub">Altaltium. Del 3 al 31 de diciembre.</p>
+    <div class="stats" aria-label="Resumen">
+      <div class="stat"><b>15</b><span>piezas de contenido</span></div>
+      <div class="stat"><b>5</b><span>reels</span></div>
+      <div class="stat"><b>10</b><span>carruseles</span></div>
+      <div class="stat"><b>29</b><span>días, del 3 al 31 dic</span></div>
+    </div>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#calendario">Calendario</a>
+      <a href="#piezas">Piezas y guiones</a>
+      <a href="#temas">5 temas de los reels</a>
+      <a href="#articulos">Artículos del blog</a>
+      <a href="#validar">Antes de publicar</a>
+      <a href="#fuentes">Fuentes</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="calendario">
+  <div class="wrap">
+    <div class="sh"><span class="no">01</span><h2>Calendario</h2></div>
+    <p class="lead">Reels de noche. Carruseles al mediodía. Sin publicar el 12, 24 y 25. Toca una pieza para ver su guion.</p>
+
+    <div class="crit">
+      <div><b>Reels, 19:00 a 20:00</b><p>Casi todos de noche, cuando la gente ve video corto. Excepción: R2 sale a las 12:00 por el evento.</p></div>
+      <div><b>Carruseles, 13:00</b><p>Entre semana, a mediodía: lectura rápida y guardado. Domingos de noche: temas de reflexión.</p></div>
+      <div><b>Fechas que pesan</b><p>Festival el 10 y su carrusel el 11. Aguinaldo el 17. Wrap el 22. Cierre el 31.</p></div>
+    </div>
+
+    <ul class="rhythm"><li><b>Semana 1</b><span>3 al 6 dic</span><span>3 piezas (1 reel, 2 carruseles)</span></li><li><b>Semana 2</b><span>7 al 13 dic</span><span>4 piezas (1 reel, 3 carruseles)</span></li><li><b>Semana 3</b><span>14 al 20 dic</span><span>3 piezas (1 reel, 2 carruseles)</span></li><li><b>Semana 4</b><span>21 al 27 dic</span><span>3 piezas (2 reels, 1 carrusel)</span></li><li><b>Semana 5</b><span>28 al 31 dic</span><span>2 piezas (0 reels, 2 carruseles)</span></li></ul>
+
+    <div class="tools" role="group" aria-label="Filtrar calendario y piezas">
+      <span class="lab">Mostrar</span>
+      <button type="button" class="btn" data-filter="all" aria-pressed="true">Todas (15)</button>
+      <button type="button" class="btn" data-filter="reel" aria-pressed="false">Reels (5)</button>
+      <button type="button" class="btn" data-filter="carrusel" aria-pressed="false">Carruseles (10)</button>
+    </div>
+    <div class="cal" role="grid" aria-label="Calendario de diciembre 2026">
+<div class="dow" role="columnheader">Lun</div>
+<div class="dow" role="columnheader">Mar</div>
+<div class="dow" role="columnheader">Mié</div>
+<div class="dow" role="columnheader">Jue</div>
+<div class="dow" role="columnheader">Vie</div>
+<div class="dow" role="columnheader">Sáb</div>
+<div class="dow" role="columnheader">Dom</div>
+<div class="day off" role="gridcell"><span class="dn">30 nov</span></div>
+<div class="day off" role="gridcell"><span class="dn">1</span></div>
+<div class="day off" role="gridcell"><span class="dn">2</span></div>
+<div class="day" role="gridcell"><span class="dn">3</span><a class="chip reel" data-fmt="reel" href="#p01" title="La colonia Mel Gibson: la casa que nació de una donación · 19:00"><b>R1</b><span>Mel Gibson</span></a></div>
+<div class="day" role="gridcell"><span class="dn">4</span><a class="chip car" data-fmt="carrusel" href="#p02" title="Comprar en CDMX al cierre de 2026 · 13:00"><b>C1</b><span>Precios CDMX</span></a></div>
+<div class="day wk" role="gridcell"><span class="dn">5</span></div>
+<div class="day wk" role="gridcell"><span class="dn">6</span><a class="chip car" data-fmt="carrusel" href="#p03" title="¿La tierra siempre gana valor? · 19:00"><b>C2</b><span>Plusvalía</span></a></div>
+<div class="day" role="gridcell"><span class="dn">7</span></div>
+<div class="day" role="gridcell"><span class="dn">8</span><a class="chip car" data-fmt="carrusel" href="#p04" title="Cómo blindarte ante empresas inmobiliarias apócrifas · 13:00"><b>C3</b><span>Fraudes</span></a></div>
+<div class="day" role="gridcell"><span class="dn">9</span></div>
+<div class="day" role="gridcell"><span class="dn">10</span><a class="chip reel" data-fmt="reel" href="#p05" title="Tope a la renta en CDMX: cuánto te pueden subir · 12:00"><b>R2</b><span>Tope rentas</span></a><small class="note" title="Festival Patrimonial 15:00 a 20:00.">Festival Patrimonial 15:00 a 20:00</small></div>
+<div class="day" role="gridcell"><span class="dn">11</span><a class="chip car" data-fmt="carrusel" href="#p06" title="Festival Patrimonial 2026: así se vivió · 13:00"><b>C4</b><span>Festival</span></a></div>
+<div class="day wk" role="gridcell"><span class="dn">12</span><small class="note" title="Día de la Virgen de Guadalupe. Sin publicación.">Día de la Virgen de Guadalupe</small></div>
+<div class="day wk" role="gridcell"><span class="dn">13</span><a class="chip car" data-fmt="carrusel" href="#p07" title="Despojo e invasión de inmuebles en el Valle de México · 19:00"><b>C5</b><span>Despojo</span></a></div>
+<div class="day" role="gridcell"><span class="dn">14</span></div>
+<div class="day" role="gridcell"><span class="dn">15</span><a class="chip car" data-fmt="carrusel" href="#p08" title="La mejor defensa de tu patrimonio: regularizar a tiempo · 13:00"><b>C6</b><span>Regularizar</span></a></div>
+<div class="day" role="gridcell"><span class="dn">16</span></div>
+<div class="day" role="gridcell"><span class="dn">17</span><a class="chip reel" data-fmt="reel" href="#p09" title="Aguinaldo: ¿enganche o inversión? · 19:00"><b>R3</b><span>Aguinaldo</span></a></div>
+<div class="day" role="gridcell"><span class="dn">18</span><a class="chip car" data-fmt="carrusel" href="#p10" title="Crowdfunding inmobiliario: la nueva puerta al mercado · 13:00"><b>C7</b><span>Crowdfunding</span></a></div>
+<div class="day wk" role="gridcell"><span class="dn">19</span></div>
+<div class="day wk" role="gridcell"><span class="dn">20</span><small class="note" title="Límite del aguinaldo.">Límite del aguinaldo</small></div>
+<div class="day" role="gridcell"><span class="dn">21</span><a class="chip car" data-fmt="carrusel" href="#p11" title="Recuperaciones inmobiliarias: precio accesible, con estrategia · 13:00"><b>C8</b><span>Recuperaciones</span></a></div>
+<div class="day" role="gridcell"><span class="dn">22</span><a class="chip reel" data-fmt="reel" href="#p12" title="Tu Wrap inmobiliario 2026 y lo que trae 2027 · 19:00"><b>R4</b><span>Wrap 2026</span></a></div>
+<div class="day" role="gridcell"><span class="dn">23</span></div>
+<div class="day" role="gridcell"><span class="dn">24</span><small class="note" title="Nochebuena. Sin publicación.">Nochebuena</small></div>
+<div class="day" role="gridcell"><span class="dn">25</span><small class="note" title="Navidad. Sin publicación.">Navidad</small></div>
+<div class="day wk" role="gridcell"><span class="dn">26</span></div>
+<div class="day wk" role="gridcell"><span class="dn">27</span><a class="chip reel" data-fmt="reel" href="#p13" title="5 consejos para invertir en bienes raíces en 2027 · 20:00"><b>R5</b><span>5 consejos 2027</span></a></div>
+<div class="day" role="gridcell"><span class="dn">28</span></div>
+<div class="day" role="gridcell"><span class="dn">29</span><a class="chip car" data-fmt="carrusel" href="#p14" title="Recuperaciones bancarias: checklist de 4 pasos · 13:00"><b>C9</b><span>Recup. bancarias</span></a></div>
+<div class="day" role="gridcell"><span class="dn">30</span></div>
+<div class="day" role="gridcell"><span class="dn">31</span><a class="chip car" data-fmt="carrusel" href="#p15" title="¿Por qué regularizar un predio? Propósito 2027 · 11:00"><b>C10</b><span>Predio en regla</span></a><small class="note" title="Fin de año.">Fin de año</small></div>
+<div class="day off" role="gridcell"><span class="dn">1 ene</span></div>
+<div class="day off wk" role="gridcell"><span class="dn">2 ene</span></div>
+<div class="day off wk" role="gridcell"><span class="dn">3 ene</span></div>
+</div>
+    <div class="legend"><span><i class="i-reel"></i>Reel (R)</span><span><i class="i-car"></i>Carrusel (C)</span></div>
+    <ul class="dates">
+      <li>10 dic: Festival Patrimonial, 15:00 a 20:00</li>
+      <li>12 dic: Día de la Virgen de Guadalupe, sin publicar</li>
+      <li>20 dic: límite para pagar el aguinaldo</li>
+      <li>24 y 25 dic: sin publicar</li>
+      <li>31 dic: cierre de año</li>
+    </ul>
+  </div>
+</section>
+
+<section id="piezas">
+  <div class="wrap">
+    <div class="sh"><span class="no">02</span><h2>Piezas y guiones</h2></div>
+    <p class="lead">15 piezas en orden. Cada una trae guion, caption, hashtags y fuentes.</p>
+    <div class="tools">
+      <button type="button" class="btn" id="openAll">Abrir todos los guiones</button>
+      <button type="button" class="btn" id="closeAll">Cerrar todos</button>
+    </div>
+    
+<article class="piece reel" id="p01" data-fmt="reel">
+  <header class="ph">
+    <div class="pd"><span class="dd">03</span><span class="dw">Jue dic</span><span class="tt">19:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-reel">Reel</span><span class="tag l-sol">Soluciones Legales</span><span class="code">R1</span></div>
+      <h3>La colonia Mel Gibson: la casa que nació de una donación</h3>
+      <p class="hook"><b>Gancho</b>En Veracruz hay una colonia con nombre de estrella de Hollywood.</p>
+      <p class="why"><b>Por qué este día</b>Abre la parrilla con una historia curiosa. Invita a ver y compartir. Jueves de noche: buen horario para video.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de video</span></summary>
+    <div class="body">
+      <p class="meta">Duración: 38 s. Gancho en 3 segundos. Cierre con eslogan.</p><div class="scene"><div class="tm">0-3 s</div><div class="sc"><p><b>Imagen</b>A cámara. Texto grande en pantalla.</p><p><b>Voz</b>En Veracruz hay una colonia con nombre de estrella de Hollywood.</p><p><b>Texto en pantalla</b>UNA COLONIA LLAMADA MEL GIBSON</p></div></div><div class="scene"><div class="tm">3-12 s</div><div class="sc"><p><b>Imagen</b>Mapa de Veracruz hacia San Andrés Tuxtla. Fotos propias o con licencia. Sin imágenes de la película.</p><p><b>Voz</b>Está en San Andrés Tuxtla. En 2005 el huracán Stan dejó a muchas familias sin casa. Mel Gibson filmaba Apocalypto en la zona. Donó medio millón de dólares.</p><p><b>Texto en pantalla</b>HURACÁN STAN · 2005 · DONATIVO: US$500 MIL</p></div></div><div class="scene"><div class="tm">12-21 s</div><div class="sc"><p><b>Imagen</b>Tres iconos que se unen: donativo, gobierno, organizaciones.</p><p><b>Voz</b>El gobierno de Veracruz sumó 154 millones de pesos. También ayudaron Rotary y otras organizaciones.</p><p><b>Texto en pantalla</b>DONATIVO + GOBIERNO + ORGANIZACIONES</p></div></div><div class="scene"><div class="tm">21-30 s</div><div class="sc"><p><b>Imagen</b>Contador animado.</p><p><b>Voz</b>Se proyectaron 366 viviendas. Las primeras 47 se inauguraron el 27 de junio de 2008.</p><p><b>Texto en pantalla</b>366 PROYECTADAS · 47 PRIMERAS EN 2008</p></div></div><div class="scene"><div class="tm">30-38 s</div><div class="sc"><p><b>Imagen</b>A cámara. Cierre con logo.</p><p><b>Voz</b>Una casa, comprada, heredada o donada, necesita escritura y registro. Eso es patrimonio seguro. En Altaltium primero dictaminamos. La llave de tu futuro.</p><p><b>Texto en pantalla</b>CASA CON ESCRITURA = PATRIMONIO SEGURO · WhatsApp 55 7100 0623</p></div></div>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">En Veracruz hay una colonia con el nombre de Mel Gibson. 🏠 Nació de una donación tras el huracán Stan. Y una casa, venga de donde venga, necesita escritura. Asesoría legal: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #MelGibson #Veracruz #PatrimonioSeguro #SolucionesLegales</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>Las fuentes no coinciden en las cifras: 109 familias, 157 casas o 366 proyectadas. El guion usa 366 y 47. Confirma antes de grabar.</p><p class="flag"><b>Validar</b>No encontré un caso reciente de Mel Gibson en Veracruz. Lo reciente es en Tepoztlán, Morelos: su hijo Christian Thomas Gibson y un puente de 15 metros suspendido por falta de permisos (30 nov 2026). Si te referías a ese caso, se cambia el guion.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://lasillarota.com/veracruz/vida/2025/8/6/mel-gibson-tiene-una-colonia-con-su-nombre-en-veracruz-esta-es-la-razon-549024.html" target="_blank" rel="noopener">La Silla Rota, 6 ago 2025: por qué hay una colonia Mel Gibson en Veracruz</a></li><li><a href="https://www.noroeste.com.mx/entretenimiento/espectaculos/apoya-mel-gibson-a-damnificados-mexicanos-KANO100820" target="_blank" rel="noopener">Noroeste (EFE): casas para damnificados con donación de Mel Gibson</a></li><li><a href="https://imagendeveracruz.mx/veracruz/en-veracruz-hay-una-colonia-llamada-mel-gibson/50403312" target="_blank" rel="noopener">Imagen de Veracruz: la historia de la colonia Mel Gibson</a></li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p02" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">04</span><span class="dw">Vie dic</span><span class="tt">13:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-res">Residencial</span><span class="code">C1</span></div>
+      <h3>Comprar en CDMX al cierre de 2026</h3>
+      <p class="hook"><b>Gancho</b>Comprar en CDMX cuesta más de lo que crees.</p>
+      <p class="why"><b>Por qué este día</b>Viernes al mediodía: lectura rápida y guardado. Tema amplio un día después del primer reel.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">8 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>Comprar en CDMX cuesta más de lo que crees</b><p>Portada. Fondo negro y número grande «2026».</p></div></li><li><span class="n">02</span><div><b>El m² más caro del país</b><p>Ronda los $58 mil (Inbaprevi, jun 2026).</p></div></li><li><span class="n">03</span><div><b>Cada alcaldía es distinta</b><p>El m² varía hasta 3.8 veces entre alcaldías.</p></div></li><li><span class="n">04</span><div><b>Los precios siguen al alza</b><p>+7.9% en el primer semestre de 2026 (SHF, nivel nacional).</p></div></li><li><span class="n">05</span><div><b>Hay menos oferta nueva</b><p>Unas 18,800 unidades en inventario. 72 proyectos en el 1T 2026, contra 100 por trimestre en 2017-2018.</p></div></li><li><span class="n">06</span><div><b>El crédito pesa</b><p>Banca privada desde 8.8%. Infonavit desde 3.69%.</p></div></li><li><span class="n">07</span><div><b>Qué hacer</b><p>Compara alcaldías. Revisa vivienda usada. Pide dictamen legal.</p></div></li><li class="last"><span class="n">08</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Agenda tu asesoría para comprar con estrategia. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Comprar en CDMX pide datos y estrategia. 🏠 Guarda este carrusel. Asesoría Residencial: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #Residencial #CompraSegura #PrecioVivienda</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>El artículo trae cifras sin fuente ($3.9 a $5 millones, «9 veces», 80,000 viviendas). No se usaron. Aquí van datos externos con fecha.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://noticias.altaltium.com/articulo/comprar-vivienda-en-la-cdmx-en-2026-entre-precios-record-y-acceso-limitado" target="_blank" rel="noopener">Artículo base: Comprar vivienda en la CDMX en 2026: entre precios récord y acceso limitado</a> (20 jul 2026)</li><li><a href="https://www.posta.com.mx/cdmx/cdmx-tiene-la-vivienda-mas-cara-de-mexico-y-esta-es-la-diferencia/vl2231032" target="_blank" rel="noopener">Posta: precio por m² en CDMX según Inbaprevi de Banorte (jun 2026)</a></li><li><a href="https://www.unotv.com/nacional/donde-mas-caro-comprar-casa-mexico-cdmx-alcanza-4-millones-pesos-2026/" target="_blank" rel="noopener">UnoTV: índice SHF, precios +7.9% en el primer semestre de 2026</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2389" target="_blank" rel="noopener">CMIC / El Economista, 10 jul 2026: 72 proyectos nuevos en el 1T 2026</a></li><li><a href="https://www.cronista.com/mexico/finanzas-economia/la-cdmx-se-queda-sin-depas-nuevos-escasez-de-vivienda-dispara-las-rentas-hasta-un-20/" target="_blank" rel="noopener">El Cronista: inventario de 18,800 unidades en la CDMX</a></li><li><a href="https://www.jornada.com.mx/2026/11/22/edito" target="_blank" rel="noopener">La Jornada, 22 nov 2026: tasas de Infonavit frente a la banca</a></li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p03" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">06</span><span class="dw">Dom dic</span><span class="tt">19:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-sol">Soluciones Legales</span><span class="code">C2</span></div>
+      <h3>¿La tierra siempre gana valor?</h3>
+      <p class="hook"><b>Gancho</b>No siempre. Depende de esto.</p>
+      <p class="why"><b>Por qué este día</b>Domingo por la noche: contenido de reflexión y guardado.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">8 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>¿La tierra siempre gana valor?</b><p>Portada. La respuesta viene en la siguiente lámina.</p></div></li><li><span class="n">02</span><div><b>No siempre</b><p>Depende de lo legal, las normas, el ambiente y la infraestructura.</p></div></li><li><span class="n">03</span><div><b>Certeza jurídica</b><p>Un título dudoso baja el valor. Y cierra el acceso al crédito.</p></div></li><li><span class="n">04</span><div><b>Uso de suelo</b><p>COS, CUS y planes parciales fijan el techo del proyecto.</p></div></li><li><span class="n">05</span><div><b>Riesgos físicos</b><p>Hundimientos, sismos e inundaciones. También tráfico e inseguridad.</p></div></li><li><span class="n">06</span><div><b>Cada lote es distinto</b><p>Una colonia buena no asegura un terreno bueno.</p></div></li><li><span class="n">07</span><div><b>Antes de comprar</b><p>1. Dictamen jurídico. 2. Uso de suelo. 3. Riesgos. 4. Demanda real.</p></div></li><li class="last"><span class="n">08</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Antes de comprar un terreno, pide tu dictamen. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Una buena colonia no garantiza una buena inversión. 📈 Revisa estos 4 puntos. Soluciones Legales: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #Plusvalía #SolucionesLegales #Dictaminación</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://noticias.altaltium.com/articulo/la-tierra-siempre-gana-valor-los-factores-que-definen-la-verdadera-plusvalia-en-la-cdmx" target="_blank" rel="noopener">Artículo base: ¿La tierra siempre gana valor? Los factores que definen la verdadera plusvalía en la CDMX</a> (17 ago 2026)</li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p04" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">08</span><span class="dw">Mar dic</span><span class="tt">13:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-sol">Soluciones Legales</span><span class="code">C3</span></div>
+      <h3>Cómo blindarte ante empresas inmobiliarias apócrifas</h3>
+      <p class="hook"><b>Gancho</b>¿Cómo saber si una inmobiliaria es real?</p>
+      <p class="why"><b>Por qué este día</b>Martes al mediodía. Guía para guardar sobre un tema que preocupa.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">8 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>¿Cómo saber si una inmobiliaria es real?</b><p>Portada. Subtítulo: guía rápida.</p></div></li><li><span class="n">02</span><div><b>Hay muchos casos</b><p>1,065 reportes de fraude inmobiliario de 2020 a 2026. Benito Juárez y Cuauhtémoc lideran las denuncias por «renta fantasma».</p></div></li><li><span class="n">03</span><div><b>La táctica</b><p>Precio muy bajo. Mucha urgencia. «Remate inmediato».</p></div></li><li><span class="n">04</span><div><b>Señales de alerta</b><p>Anticipo en efectivo. Transferencia a persona física. Cobros extra. No muestran escritura ni folio real.</p></div></li><li><span class="n">05</span><div><b>Señales de confianza</b><p>Registro ante Profeco. Afiliación gremial comprobable. Datos de notario verificables.</p></div></li><li><span class="n">06</span><div><b>Verifica en el Registro Público</b><p>Folio real, dueño y gravámenes, antes de pagar.</p></div></li><li><span class="n">07</span><div><b>Si ya te pasó</b><p>Denuncia ante la Policía Cibernética SSC-CDMX, la Fiscalía y Profeco (55 5568 8722).</p></div></li><li class="last"><span class="n">08</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Verifica antes de pagar: escríbenos. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Un fraude se evita antes de pagar, no después. 🔍 Guarda esta guía. WhatsApp: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #FraudesInmobiliarios #SolucionesLegales #CompraSegura</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>Que el área legal confirme la frase sobre Profeco y AMPI.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://noticias.altaltium.com/articulo/la-epidemia-de-fraudes-inmobiliarios-en-la-cdmx-como-identificar-y-blindarse-ante-empresas-apocrifas" target="_blank" rel="noopener">Artículo base: La epidemia de fraudes inmobiliarios en la CDMX: cómo identificar y blindarse ante empresas apócrifas</a> (4 sep 2026)</li><li><a href="https://www.excelsior.com.mx/ciudad-de-mexico/delitos-patrimoniales-recomendaciones-evitar-fraudes" target="_blank" rel="noopener">Excélsior: 1,065 reportes de fraude inmobiliario entre 2020 y 2026</a></li><li><a href="https://www.excelsior.com.mx/ciudad-de-mexico/suman-27-denuncias-por-rentas-fantasma-cdmx" target="_blank" rel="noopener">Excélsior: denuncias por rentas fantasma en la CDMX</a></li><li><a href="https://www.publimetro.com.mx/noticias/2026/11/05/fraudes-inmobiliarios-en-cdmx-alertan-por-falsos-anuncios-de-renta-y-robo-de-depositos/" target="_blank" rel="noopener">Publimetro, 5 nov 2026: falsos anuncios de renta y dónde denunciar</a></li><li><a href="https://www.razon.com.mx/ciudad/2026/07/08/detectan-a-59-empresas-y-personas-relacionadas-a-los-fraudes-inmobiliarios/" target="_blank" rel="noopener">La Razón, 8 jul 2026: 59 empresas y personas ligadas a fraudes inmobiliarios</a></li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece reel" id="p05" data-fmt="reel">
+  <header class="ph">
+    <div class="pd"><span class="dd">10</span><span class="dw">Jue dic</span><span class="tt">12:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-reel">Reel</span><span class="tag l-res">Residencial</span><span class="code">R2</span></div>
+      <h3>Tope a la renta en CDMX: cuánto te pueden subir</h3>
+      <p class="hook"><b>Gancho</b>Tu renta en CDMX no puede subir lo que el casero quiera.</p>
+      <p class="why"><b>Por qué este día</b>Sale a las 12:00, no de noche, porque a las 15:00 empieza el Festival Patrimonial. Tema con búsqueda constante.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de video</span></summary>
+    <div class="body">
+      <p class="meta">Duración: 40 s. Gancho en 3 segundos. Cierre con eslogan.</p><div class="scene"><div class="tm">0-3 s</div><div class="sc"><p><b>Imagen</b>A cámara. Texto grande.</p><p><b>Voz</b>Tu renta en CDMX no puede subir lo que el casero quiera.</p><p><b>Texto en pantalla</b>¿CUÁNTO TE PUEDEN SUBIR LA RENTA?</p></div></div><div class="scene"><div class="tm">3-12 s</div><div class="sc"><p><b>Imagen</b>Sello de la Corte hecho con ilustración propia. Sin logos oficiales.</p><p><b>Voz</b>En febrero de 2026 la Suprema Corte validó el tope. El aumento anual no puede pasar la inflación del año anterior. En 2026, es 3.69%.</p><p><b>Texto en pantalla</b>TOPE 2026: 3.69% · Fuente: SCJN</p></div></div><div class="scene"><div class="tm">12-22 s</div><div class="sc"><p><b>Imagen</b>Cálculo animado en pantalla.</p><p><b>Voz</b>Ejemplo. Renta de 20 mil pesos. Aumento máximo: 738 pesos. Renta nueva: 20,738 como máximo.</p><p><b>Texto en pantalla</b>$20,000 × 3.69% = $738</p></div></div><div class="scene"><div class="tm">22-32 s</div><div class="sc"><p><b>Imagen</b>Pantalla dividida: arrendador | inquilino.</p><p><b>Voz</b>Arrendador: calcula bien y pon todo en el contrato. Inquilino: revisa el aviso antes de aceptar.</p><p><b>Texto en pantalla</b>ARRENDADOR: calcula y documenta · INQUILINO: revisa el aviso</p></div></div><div class="scene"><div class="tm">32-40 s</div><div class="sc"><p><b>Imagen</b>A cámara. Cierre con logo y datos del evento.</p><p><b>Voz</b>Aún hay temas pendientes, como el registro digital de contratos. Mientras tanto: contrato claro y renta justa. Y hoy te esperamos en el Festival Patrimonial, en Louisiana 95, de 3 a 8 de la tarde. Entrada gratuita.</p><p><b>Texto en pantalla</b>FESTIVAL PATRIMONIAL · HOY 15:00 A 20:00 · LOUISIANA 95</p></div></div>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Tope a la renta en CDMX: el aumento anual no puede pasar la inflación del año anterior (3.69% en 2026). 📌 Calcula el tuyo. Y hoy, Festival Patrimonial en Louisiana 95, de 15:00 a 20:00. Entrada gratuita.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #TopeRentas #RentasCDMX #FestivalPatrimonial #Residencial</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>Las fuentes no coinciden: ¿el tope aplica a todos los contratos o solo a los de 3 años o más? Que Despacho Palma y Asociados lo confirme antes de grabar.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://expansion.mx/finanzas-personales/2026/02/19/tope-aumento-de-renta-cdmx-cuanto-es-como-calcularlo" target="_blank" rel="noopener">Expansión, 19 feb 2026: tope al aumento de renta en CDMX</a></li><li><a href="https://www.elimparcial.com/dinero/2026/02/19/suprema-corte-de-justicia-establece-un-tope-al-aumento-anual-de-renta-en-cdmx/" target="_blank" rel="noopener">El Imparcial, 19 feb 2026: la SCJN fija el tope anual de renta</a></li><li><a href="https://www.nmas.com.mx/economia/rentas-en-cdmx-por-los-cielos-tendran-tope-con-esta-condicion-clave-inflacion/" target="_blank" rel="noopener">N+: el tope y la condición del contrato de tres años o más</a></li><li><a href="https://grupoanimal.mx/estados/cdmx-frena-aumento-rentas-multas-arrendadores" target="_blank" rel="noopener">Grupo Animal, 15 oct 2026: iniciativa con multas por rebasar el tope</a></li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p06" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">11</span><span class="dw">Vie dic</span><span class="tt">13:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-evt">Evento Altaltium</span><span class="code">C4</span></div>
+      <h3>Festival Patrimonial 2026: así se vivió</h3>
+      <p class="hook"><b>Gancho</b>Gracias por vivir el Festival Patrimonial 2026.</p>
+      <p class="why"><b>Por qué este día</b>Se publica un día después del evento, como pediste. Viernes al mediodía.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">8 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>Así se vivió el Festival Patrimonial 2026</b><p>Portada con la mejor foto del evento. [Foto real]</p></div></li><li><span class="n">02</span><div><b>Gracias por venir</b><p>Entrada gratuita. Louisiana 95. De 3 a 8 de la tarde. [Foto de asistentes]</p></div></li><li><span class="n">03</span><div><b>Conferencias</b><p>Bases para hacer crecer tu patrimonio de forma inteligente y segura. [Foto y nombres de ponentes]</p></div></li><li><span class="n">04</span><div><b>Lo que nos llevamos</b><p>3 ideas clave de las conferencias. [Completar con ideas reales]</p></div></li><li><span class="n">05</span><div><b>Networking</b><p>Personas con la misma meta: crecer su patrimonio. [Foto de convivencia]</p></div></li><li><span class="n">06</span><div><b>Material de apoyo</b><p>Recursos para seguir aprendiendo. [Confirmar qué se entregó]</p></div></li><li><span class="n">07</span><div><b>Lo que sigue</b><p>Agenda tu asesoría. Avísanos si quieres el próximo evento. [Anunciar fecha si ya existe]</p></div></li><li class="last"><span class="n">08</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Agenda tu asesoría con Altaltium. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Gracias por ser parte del Festival Patrimonial 2026. 🎉🏡 Aprendimos, convivimos y seguimos creciendo juntos. Asesoría: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #FestivalPatrimonial #Altaltium #PatrimonioSeguro</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>Completa con fotos y datos reales del evento. Solo se usó lo que dice la invitación. Los textos entre corchetes son pendientes.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li>Base: Invitación del Festival Patrimonial 2026 (10 dic, Louisiana 95, 15:00 a 20:00), del calendario de Altaltium.</li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p07" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">13</span><span class="dw">Dom dic</span><span class="tt">19:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-sol">Soluciones Legales</span><span class="code">C5</span></div>
+      <h3>Despojo e invasión de inmuebles en el Valle de México</h3>
+      <p class="hook"><b>Gancho</b>¿Tu propiedad está protegida en papel?</p>
+      <p class="why"><b>Por qué este día</b>Domingo por la noche. El 12 se evita por el Día de la Virgen de Guadalupe. Tema que preocupa por el patrimonio.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">8 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>¿Tu propiedad está protegida en papel?</b><p>Portada. Fondo negro con líneas del isotipo.</p></div></li><li><span class="n">02</span><div><b>Las denuncias suben en Edomex</b><p>5,530 carpetas por despojo y delitos contra la propiedad, de abril 2025 a abril 2026. Son 8.75% más. Unas 15 al día.</p></div></li><li><span class="n">03</span><div><b>Operación Restitución</b><p>Más de 2,048 inmuebles asegurados. 1,147 ya regresaron a sus dueños.</p></div></li><li><span class="n">04</span><div><b>Municipios con más casos</b><p>Ecatepec, Nezahualcóyotl, Chimalhuacán, Ixtapaluca, Valle de Chalco y La Paz.</p></div></li><li><span class="n">05</span><div><b>Quién es más vulnerable</b><p>Sucesiones sin cerrar. Predios intestados. Casas vacías. Dueños en el extranjero.</p></div></li><li><span class="n">06</span><div><b>La mejor defensa</b><p>Regularizar ante notario y registro. Y auditar tus escrituras.</p></div></li><li><span class="n">07</span><div><b>Tres acciones hoy</b><p>Consulta tu folio real. Paga predial y agua. Vigila lo desocupado.</p></div></li><li class="last"><span class="n">08</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Si tienes un inmueble irregular, lo dictaminamos sin costo. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">La posesión no basta: necesitas blindaje legal. 🛡️ Revisa estos puntos. Dictamen sin costo: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #DespojoInmobiliario #SolucionesLegales #PatrimonioSeguro</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>Las cifras vienen del artículo de Altaltium (corte abril 2026). No se pudieron verificar por otra vía. Revisa si hay un corte nuevo.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://noticias.altaltium.com/articulo/despojo-e-invasion-de-inmuebles-el-riesgo-patrimonial-que-crece-en-el-valle-de-mexico-durante-2026" target="_blank" rel="noopener">Artículo base: Despojo e invasión de inmuebles: el riesgo patrimonial que crece en el Valle de México durante 2026</a> (24 ago 2026)</li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p08" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">15</span><span class="dw">Mar dic</span><span class="tt">13:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-sol">Soluciones Legales</span><span class="code">C6</span></div>
+      <h3>La mejor defensa de tu patrimonio: regularizar a tiempo</h3>
+      <p class="hook"><b>Gancho</b>Tener las llaves no es tener blindaje legal.</p>
+      <p class="why"><b>Por qué este día</b>Martes al mediodía. Es la respuesta práctica al carrusel de despojo.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">9 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>Tener las llaves no es tener blindaje legal</b><p>Portada. La seguridad viene del respaldo jurídico, no solo de la posesión.</p></div></li><li><span class="n">02</span><div><b>Quién es más vulnerable</b><p>Herencias sin cerrar. Predios intestados. Contratos privados. Inmuebles abandonados. Dueños en el extranjero.</p></div></li><li><span class="n">03</span><div><b>Acción 1</b><p>Revisa el Registro Público. Que esté a tu nombre.</p></div></li><li><span class="n">04</span><div><b>Acción 2</b><p>Cierra las sucesiones pendientes.</p></div></li><li><span class="n">05</span><div><b>Acción 3</b><p>Predial y agua al corriente.</p></div></li><li><span class="n">06</span><div><b>Acción 4</b><p>Pasa del contrato privado a escritura ante notario.</p></div></li><li><span class="n">07</span><div><b>Acción 5</b><p>Consulta tu situación registral seguido. Vigila lo desocupado.</p></div></li><li><span class="n">08</span><div><b>El beneficio</b><p>Vendes más rápido y puedes acceder a crédito.</p></div></li><li class="last"><span class="n">09</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Regulariza con certeza jurídica: Soluciones Legales. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Regularizar hoy evita perder tiempo y patrimonio mañana. ✅ Guarda esta lista. Soluciones Legales: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #Regularización #SolucionesLegales #PatrimonioSeguro</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>El artículo trae diez acciones. Aquí van cinco. Para las diez, haz dos carruseles.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://noticias.altaltium.com/articulo/la-mejor-defensa-de-tu-patrimonio-en-2026-regularizar-antes-de-que-sea-demasiado-tarde" target="_blank" rel="noopener">Artículo base: La mejor defensa de tu patrimonio en 2026: regularizar antes de que sea demasiado tarde</a> (20 jul 2026)</li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece reel" id="p09" data-fmt="reel">
+  <header class="ph">
+    <div class="pd"><span class="dd">17</span><span class="dw">Jue dic</span><span class="tt">19:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-reel">Reel</span><span class="tag l-res">Residencial</span><span class="code">R3</span></div>
+      <h3>Aguinaldo: ¿enganche o inversión?</h3>
+      <p class="hook"><b>Gancho</b>Llega tu aguinaldo. ¿Y si lo usas para tu enganche?</p>
+      <p class="why"><b>Por qué este día</b>La ley pide pagar el aguinaldo antes del 20 de dic. La gente decide en qué usarlo. Jueves de noche, como los otros reels.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de video</span></summary>
+    <div class="body">
+      <p class="meta">Duración: 45 s. Gancho en 3 segundos. Cierre con eslogan.</p><div class="scene"><div class="tm">0-3 s</div><div class="sc"><p><b>Imagen</b>A cámara, con sobre o billetes en la mano.</p><p><b>Voz</b>Llega tu aguinaldo. ¿Y si lo usas para tu enganche?</p><p><b>Texto en pantalla</b>AGUINALDO: ¿ENGANCHE?</p></div></div><div class="scene"><div class="tm">3-13 s</div><div class="sc"><p><b>Imagen</b>Gráfico de dos barras con las tasas.</p><p><b>Voz</b>Ojo con las tasas. Banca privada: desde 8.8%. Infonavit: desde 3.69%, según tu ingreso. Banxico pausó sus recortes en 2026. No esperes bajas rápidas.</p><p><b>Texto en pantalla</b>BANCA desde 8.8% · INFONAVIT desde 3.69% · Fuente: La Jornada, nov 2026</p></div></div><div class="scene"><div class="tm">13-24 s</div><div class="sc"><p><b>Imagen</b>Lista animada de tres pasos.</p><p><b>Voz</b>Tres pasos. Uno: revisa tu precalificación. Dos: compara el CAT, no solo la tasa. Tres: aparta dinero para escrituración e impuestos.</p><p><b>Texto en pantalla</b>1 PRECALIFICA · 2 COMPARA EL CAT · 3 APARTA GASTOS</p></div></div><div class="scene"><div class="tm">24-36 s</div><div class="sc"><p><b>Imagen</b>A cámara.</p><p><b>Voz</b>¿Aún no es momento de comprar? Hay inversión colectiva con tickets accesibles. Pide contrato y dictamen. Y pregunta en qué se usa tu dinero.</p><p><b>Texto en pantalla</b>INVIERTE EN PROYECTOS, NO EN PROMESAS</p></div></div><div class="scene"><div class="tm">36-45 s</div><div class="sc"><p><b>Imagen</b>A cámara. Cierre con logo.</p><p><b>Voz</b>Tu aguinaldo rinde más con estrategia. Agenda tu asesoría con Altaltium. La llave de tu futuro.</p><p><b>Texto en pantalla</b>AGENDA TU ASESORÍA · WhatsApp 55 7100 0623</p></div></div>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Tu aguinaldo puede ser el primer paso hacia tu patrimonio. 💼 Compara tasas, calcula tu capacidad y decide con asesoría. WhatsApp: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #Aguinaldo #CréditoHipotecario #Infonavit</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>Confirma la tasa vigente de Banxico el día de grabar. Sin promesas de rendimiento.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://www.jornada.com.mx/2026/11/22/edito" target="_blank" rel="noopener">La Jornada, 22 nov 2026: tasas de Infonavit frente a la banca</a></li><li><a href="https://www.record.com.mx/historia/infonavit-o-credito-bancario-que-conviene-mas-para-comprar-casa-en-2026-2026100704065223829" target="_blank" rel="noopener">Récord: Infonavit o crédito bancario en 2026</a></li><li><a href="https://www.foxsports.com.mx/2026/05/27/infonavit-como-y-cuanto-dinero-te-presta-en-2026-requisitos-monto-maximo-plazos-y-cuotas" target="_blank" rel="noopener">Fox Sports, 27 may 2026: monto máximo del crédito Infonavit</a></li><li><a href="https://www.liderempresarial.com/banxico-mantiene-la-tasa-como-afecta-a-tu-credito-y-ahorro/" target="_blank" rel="noopener">Líder Empresarial: Banxico mantiene la tasa en 6.50%</a></li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p10" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">18</span><span class="dw">Vie dic</span><span class="tt">13:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-mic">Micro Inversiones</span><span class="code">C7</span></div>
+      <h3>Crowdfunding inmobiliario: la nueva puerta al mercado</h3>
+      <p class="hook"><b>Gancho</b>¿Invertir en bienes raíces sin comprar un inmueble?</p>
+      <p class="why"><b>Por qué este día</b>Viernes al mediodía, un día después del reel de aguinaldo. Responde a quien quiere invertir con menos dinero.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">8 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>¿Invertir en bienes raíces sin comprar un inmueble?</b><p>Portada. Fondo negro con acento teal.</p></div></li><li><span class="n">02</span><div><b>Qué es</b><p>Varias personas ponen dinero en un proyecto. Reciben rendimientos proporcionales.</p></div></li><li><span class="n">03</span><div><b>De dónde salen</b><p>Rentas, plusvalía o venta del inmueble.</p></div></li><li><span class="n">04</span><div><b>Los riesgos</b><p>Poca liquidez. Retrasos o cancelaciones. Es de mediano y largo plazo.</p></div></li><li><span class="n">05</span><div><b>Marco legal</b><p>Opera bajo la Ley Fintech. Revisa las reglas fiscales vigentes.</p></div></li><li><span class="n">06</span><div><b>Tres preguntas</b><p>¿Qué contrato me respalda? ¿En qué se usa mi dinero? ¿Cuál es el plazo?</p></div></li><li><span class="n">07</span><div><b>Micro Inversiones Altaltium</b><p>Tickets accesibles. Contrato y dictamen previo. Proyectos, no promesas.</p></div></li><li class="last"><span class="n">08</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Conoce Micro Inversiones. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Invertir en bienes raíces ya no es solo para grandes capitales. 💼 Conoce cómo funciona y qué preguntar. Micro Inversiones: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #MicroInversiones #CrowdfundingInmobiliario #InversiónInteligente</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>El artículo habla de un límite de $14.2 millones y de retenciones sin fecha. No se incluyeron. Sin cifras de rendimiento.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://noticias.altaltium.com/articulo/crowdfunding-inmobiliario-la-nueva-puerta-al-mercado-de-los-bienes-raices" target="_blank" rel="noopener">Artículo base: Crowdfunding inmobiliario: la nueva puerta al mercado de los bienes raíces</a> (24 ago 2026)</li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p11" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">21</span><span class="dw">Lun dic</span><span class="tt">13:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-out">Outlet Inmobiliario</span><span class="code">C8</span></div>
+      <h3>Recuperaciones inmobiliarias: precio accesible, con estrategia</h3>
+      <p class="hook"><b>Gancho</b>¿Por qué cuesta menos una recuperación inmobiliaria?</p>
+      <p class="why"><b>Por qué este día</b>Lunes al mediodía, antes de los días de menos actividad (23 al 26). Queda guardado para después.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">9 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>¿Por qué cuesta menos una recuperación inmobiliaria?</b><p>Portada con pregunta.</p></div></li><li><span class="n">02</span><div><b>Qué son</b><p>Inmuebles que el banco retoma por un crédito no pagado. Busca recuperar capital, no ganar.</p></div></li><li><span class="n">03</span><div><b>El descuento</b><p>Estimaciones hablan de 20% a 60% bajo el valor comercial. Cambia por caso.</p></div></li><li><span class="n">04</span><div><b>Un trámite en curso</b><p>Hay juicio, adjudicación o escrituración pendiente. La posesión no es inmediata.</p></div></li><li><span class="n">05</span><div><b>El tiempo</b><p>Puede tardar meses o años.</p></div></li><li><span class="n">06</span><div><b>Los riesgos</b><p>Litigios largos. Inmuebles ocupados. Poca inspección física.</p></div></li><li><span class="n">07</span><div><b>Quién encaja</b><p>Quien no necesita mudarse ya, puede esperar y entiende el proceso.</p></div></li><li><span class="n">08</span><div><b>La clave</b><p>Asesoría legal y dictamen previo.</p></div></li><li class="last"><span class="n">09</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Solicita tu dictamen jurídico antes de invertir. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Precio accesible no es improvisar. ⚖️ Antes de entrar a una recuperación, conoce el proceso. Outlet Inmobiliario: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #OutletInmobiliario #RecuperacionesBancarias #InversiónInmobiliaria</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>El rango de 20% a 60% no trae fecha. Verifica la fuente o preséntalo como estimación.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://noticias.altaltium.com/articulo/recuperaciones-inmobiliarias-acceso-mas-barato-pero-con-riesgos-que-exigen-estrategia" target="_blank" rel="noopener">Artículo base: Recuperaciones inmobiliarias: acceso más barato, pero con riesgos que exigen estrategia</a> (20 jul 2026)</li><li><a href="https://www.elimparcial.com/dinero/2025/10/25/ofrecen-casas-de-remate-y-terminan-robandote-los-ahorros-alerta-profeco-por-fraudes-en-redes/" target="_blank" rel="noopener">El Imparcial: alerta de Profeco por falsos remates bancarios (oct 2025)</a></li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece reel" id="p12" data-fmt="reel">
+  <header class="ph">
+    <div class="pd"><span class="dd">22</span><span class="dw">Mar dic</span><span class="tt">19:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-reel">Reel</span><span class="tag l-res">Residencial</span><span class="code">R4</span></div>
+      <h3>Tu Wrap inmobiliario 2026 y lo que trae 2027</h3>
+      <p class="hook"><b>Gancho</b>Tu Wrap inmobiliario 2026 ya llegó.</p>
+      <p class="why"><b>Por qué este día</b>Martes de noche, antes de Navidad. Cierra el año con un resumen fácil de ver y compartir.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de video</span></summary>
+    <div class="body">
+      <p class="meta">Duración: 45 s. Gancho en 3 segundos. Cierre con eslogan.</p><div class="scene"><div class="tm">0-3 s</div><div class="sc"><p><b>Imagen</b>Pantalla animada en teal y negro, estilo «resumen del año». Diseño propio.</p><p><b>Voz</b>Tu Wrap inmobiliario 2026 ya llegó.</p><p><b>Texto en pantalla</b>TU WRAP INMOBILIARIO 2026</p></div></div><div class="scene"><div class="tm">3-11 s</div><div class="sc"><p><b>Imagen</b>Tarjeta 1: «Lo más escuchado».</p><p><b>Voz</b>Lo más escuchado del año: precios al alza. Las casas con crédito subieron 7.9% en el primer semestre. La vivienda económica subió 10%.</p><p><b>Texto en pantalla</b>PRECIOS +7.9% · VIVIENDA ECONÓMICA +10%</p></div></div><div class="scene"><div class="tm">11-18 s</div><div class="sc"><p><b>Imagen</b>Tarjeta 2: «Éxito del año».</p><p><b>Voz</b>El éxito del año: el tope a rentas. La Corte validó que la renta suba, como máximo, la inflación. En 2026, 3.69%.</p><p><b>Texto en pantalla</b>TOPE A RENTAS: 3.69%</p></div></div><div class="scene"><div class="tm">18-24 s</div><div class="sc"><p><b>Imagen</b>Tarjeta 3: «Invitado especial».</p><p><b>Voz</b>El invitado especial: el Mundial. No cambió todo. Aceleró tendencias que ya existían.</p><p><b>Texto en pantalla</b>MUNDIAL 2026: ACELERADOR DE TENDENCIAS</p></div></div><div class="scene"><div class="tm">24-30 s</div><div class="sc"><p><b>Imagen</b>Tarjeta 4: «Lo menos escuchado».</p><p><b>Voz</b>Lo menos escuchado: vivienda nueva. Entraron 72 proyectos en el primer trimestre. Antes eran 100 por trimestre.</p><p><b>Texto en pantalla</b>72 vs 100 PROYECTOS</p></div></div><div class="scene"><div class="tm">30-40 s</div><div class="sc"><p><b>Imagen</b>Tarjeta 5: «Lo que viene en 2027».</p><p><b>Voz</b>Y en 2027: los precios siguen al alza, pero más lento, entre 6% y 8%, según Fitch. El crédito podría reactivarse. Y llegaría más vivienda terminada, si los proyectos avanzan.</p><p><b>Texto en pantalla</b>2027: PRECIOS +6% A 8% · CRÉDITO SE REACTIVA · MÁS VIVIENDA</p></div></div><div class="scene"><div class="tm">40-45 s</div><div class="sc"><p><b>Imagen</b>A cámara. Cierre con logo.</p><p><b>Voz</b>Tu mejor jugada en 2027: decidir con datos. Altaltium. La llave de tu futuro.</p><p><b>Texto en pantalla</b>DECIDE CON DATOS · WhatsApp 55 7100 0623</p></div></div>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Tu Wrap inmobiliario 2026 🎧🏠 Lo más importante del año y lo que viene en 2027. ¿Cuál fue tu momento inmobiliario del año? Cuéntanos.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #WrapInmobiliario #Resumen2026 #Inmobiliario2027</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>El pronóstico de Fitch (6% a 8% en 2027) es de diciembre de 2025. Confirma si hay uno más nuevo.</p><p class="flag"><b>Validar</b>Usa diseño propio. Sin logos ni formas de Spotify.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://forbes.com.mx/?p=1433411" target="_blank" rel="noopener">Forbes México: mercado hipotecario y precios SHF en 2026</a></li><li><a href="https://www.unotv.com/nacional/donde-mas-caro-comprar-casa-mexico-cdmx-alcanza-4-millones-pesos-2026/" target="_blank" rel="noopener">UnoTV: índice SHF, precios +7.9% en el primer semestre de 2026</a></li><li><a href="https://expansion.mx/finanzas-personales/2026/02/19/tope-aumento-de-renta-cdmx-cuanto-es-como-calcularlo" target="_blank" rel="noopener">Expansión, 19 feb 2026: tope al aumento de renta en CDMX</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2358" target="_blank" rel="noopener">CMIC / Reporte Indigo, 26 jun 2026: el Mundial acelera tendencias en la CDMX</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2389" target="_blank" rel="noopener">CMIC / El Economista, 10 jul 2026: 72 proyectos nuevos en el 1T 2026</a></li><li><a href="https://expansion.mx/inmobiliario/2025/12/10/vivienda-mexico-no-bajara-precio-2026" target="_blank" rel="noopener">Expansión, 10 dic 2025: Fitch prevé alza de 6% a 8% en 2027</a></li><li><a href="https://www.bbvaresearch.com/publicaciones/mexico-situacion-inmobiliaria-segundo-semestre-2026/" target="_blank" rel="noopener">BBVA Research: Situación Inmobiliaria México, 2S 2026</a></li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece reel" id="p13" data-fmt="reel">
+  <header class="ph">
+    <div class="pd"><span class="dd">27</span><span class="dw">Dom dic</span><span class="tt">20:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-reel">Reel</span><span class="tag l-res">Residencial</span><span class="code">R5</span></div>
+      <h3>5 consejos para invertir en bienes raíces en 2027</h3>
+      <p class="hook"><b>Gancho</b>Estos 5 consejos te ayudan a decidir mejor en 2027.</p>
+      <p class="why"><b>Por qué este día</b>Domingo de noche, después de las fiestas. Lista fácil de guardar para planear el año.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de video</span></summary>
+    <div class="body">
+      <p class="meta">Duración: 48 s. Gancho en 3 segundos. Cierre con eslogan.</p><div class="scene"><div class="tm">0-3 s</div><div class="sc"><p><b>Imagen</b>A cámara. Texto grande.</p><p><b>Voz</b>Estos 5 consejos te ayudan a decidir mejor en 2027.</p><p><b>Texto en pantalla</b>5 CONSEJOS PARA INVERTIR EN 2027</p></div></div><div class="scene"><div class="tm">3-11 s</div><div class="sc"><p><b>Imagen</b>Mapa con barras animadas.</p><p><b>Voz</b>Uno: elige la zona por su infraestructura. En cinco años, GAM subió 72.7% e Iztapalapa 59.8%. El promedio de la CDMX, 34.9%. Son precios de anuncio.</p><p><b>Texto en pantalla</b>1. ZONA CON INFRAESTRUCTURA</p></div></div><div class="scene"><div class="tm">11-19 s</div><div class="sc"><p><b>Imagen</b>Cálculo animado.</p><p><b>Voz</b>Dos: haz números con el tope de renta. La renta solo sube lo que marca la inflación. En CDMX, el rendimiento por renta ronda 7.6% al año, según una nota de La Prensa.</p><p><b>Texto en pantalla</b>2. HAZ NÚMEROS CON EL TOPE</p></div></div><div class="scene"><div class="tm">19-27 s</div><div class="sc"><p><b>Imagen</b>Gráfico de dos barras.</p><p><b>Voz</b>Tres: cuida el crédito. Banca desde 8.8%. Infonavit desde 3.69%. Se esperan bajas pequeñas. Compara el CAT.</p><p><b>Texto en pantalla</b>3. COMPARA EL CAT</p></div></div><div class="scene"><div class="tm">27-35 s</div><div class="sc"><p><b>Imagen</b>Antes y después de un inmueble propio.</p><p><b>Voz</b>Cuatro: mira la vivienda usada. Hay poca vivienda nueva. Una usada, bien ubicada y bien remodelada, puede ganar valor.</p><p><b>Texto en pantalla</b>4. USADA + REMODELACIÓN</p></div></div><div class="scene"><div class="tm">35-43 s</div><div class="sc"><p><b>Imagen</b>Lista de verificación.</p><p><b>Voz</b>Cinco: blinda lo legal. Hay 1,065 reportes de fraude inmobiliario de 2020 a 2026. Pide dictamen, revisa el Registro Público y usa notario.</p><p><b>Texto en pantalla</b>5. DICTAMEN ANTES DE PAGAR</p></div></div><div class="scene"><div class="tm">43-48 s</div><div class="sc"><p><b>Imagen</b>A cámara. Cierre con logo.</p><p><b>Voz</b>Invertir tiene riesgos. Con estrategia, se decide mejor. Altaltium. La llave de tu futuro.</p><p><b>Texto en pantalla</b>ASESORÍA · WhatsApp 55 7100 0623</p></div></div>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">5 consejos para invertir en bienes raíces en 2027. 📈 Guárdalos y compártelos. Contenido informativo: no es asesoría financiera ni promete rendimientos. Asesoría: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #InvertirEn2027 #InversiónInmobiliaria #Residencial</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>No es asesoría financiera ni promete ganancias. Dilo en el caption, como está.</p><p class="flag"><b>Validar</b>El 7.6% es rendimiento bruto por renta, según una nota de La Prensa. Confirma antes de grabar.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://politica.expansion.mx/cdmx/2026/10/17/el-cablebus-y-las-utopias-transforman-valor-de-la-vivienda" target="_blank" rel="noopener">Expansión, 17 oct 2026: el Cablebús y las Utopías transforman el valor de la vivienda</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2361" target="_blank" rel="noopener">CMIC / La Prensa, 29 jun 2026: CDMX lidera la rentabilidad con 7.62% anual</a></li><li><a href="https://expansion.mx/finanzas-personales/2026/02/19/tope-aumento-de-renta-cdmx-cuanto-es-como-calcularlo" target="_blank" rel="noopener">Expansión, 19 feb 2026: tope al aumento de renta en CDMX</a></li><li><a href="https://www.jornada.com.mx/2026/11/22/edito" target="_blank" rel="noopener">La Jornada, 22 nov 2026: tasas de Infonavit frente a la banca</a></li><li><a href="https://expansion.mx/inmobiliario/2025/12/10/vivienda-mexico-no-bajara-precio-2026" target="_blank" rel="noopener">Expansión, 10 dic 2025: Fitch prevé alza de 6% a 8% en 2027</a></li><li><a href="https://www.excelsior.com.mx/ciudad-de-mexico/delitos-patrimoniales-recomendaciones-evitar-fraudes" target="_blank" rel="noopener">Excélsior: 1,065 reportes de fraude inmobiliario entre 2020 y 2026</a></li><li><a href="https://www.elfinanciero.com.mx/empresas/2025/11/20/mercado-inmobiliario-2025-vivienda-usada-crece-mas-rapido-que-la-nueva-y-acapara-creditos/" target="_blank" rel="noopener">El Financiero, 20 nov 2025: vivienda usada acapara 63.8% de los créditos</a></li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p14" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">29</span><span class="dw">Mar dic</span><span class="tt">13:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-out">Outlet Inmobiliario</span><span class="code">C9</span></div>
+      <h3>Recuperaciones bancarias: checklist de 4 pasos</h3>
+      <p class="hook"><b>Gancho</b>¿Oportunidad real o fraude? Revisa estos 4 pasos.</p>
+      <p class="why"><b>Por qué este día</b>Martes al mediodía, cuando vuelve la actividad. Segunda parte de la mini serie del 21 de diciembre.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">9 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>¿Oportunidad real o fraude?</b><p>Portada. Subtítulo: checklist de 4 pasos.</p></div></li><li><span class="n">02</span><div><b>El modelo legítimo</b><p>El banco demanda por un crédito no pagado. Puede haber cesiones de derechos con descuento.</p></div></li><li><span class="n">03</span><div><b>El riesgo</b><p>Intermediarios informales y empresas fachada. Mucha urgencia. Promesas de rendimiento.</p></div></li><li><span class="n">04</span><div><b>Paso 1: expediente</b><p>Revisa el juzgado. Confirma el banco titular y el estatus del juicio.</p></div></li><li><span class="n">05</span><div><b>Paso 2: posesión</b><p>¿Quién vive ahí? ¿Cuánto costaría un desalojo?</p></div></li><li><span class="n">06</span><div><b>Paso 3: notario</b><p>Valida su patente. Pide certificado de libertad de gravamen y anotaciones preventivas.</p></div></li><li><span class="n">07</span><div><b>Paso 4: pagos</b><p>Documentos primero, anticipo después. Nada a personas físicas. Valida a la comercializadora en la Secretaría de Economía.</p></div></li><li><span class="n">08</span><div><b>Asesoría independiente</b><p>Evita errores que cuestan años.</p></div></li><li class="last"><span class="n">09</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Valida tu oportunidad con Outlet Inmobiliario antes de pagar. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Una oportunidad real se puede verificar. ✅ Guarda este checklist. Outlet Inmobiliario: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #OutletInmobiliario #RecuperaciónHipotecaria #CesiónDeDerechos</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>Los trámites del Registro Público y de Economía pueden haber cambiado. Confirma con el área legal.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://noticias.altaltium.com/articulo/recuperaciones-bancarias-bajo-la-lupa-como-identificar-oportunidades-reales-y-evitar-fraudes-en-un-mercado-de-alta-exigencia" target="_blank" rel="noopener">Artículo base: Recuperaciones bancarias bajo la lupa: cómo identificar oportunidades reales y evitar fraudes</a> (20 jul 2026)</li><li><a href="https://www.elimparcial.com/dinero/2025/10/25/ofrecen-casas-de-remate-y-terminan-robandote-los-ahorros-alerta-profeco-por-fraudes-en-redes/" target="_blank" rel="noopener">El Imparcial: alerta de Profeco por falsos remates bancarios (oct 2025)</a></li></ul>
+    </div>
+  </details>
+</article>
+
+<article class="piece carrusel" id="p15" data-fmt="carrusel">
+  <header class="ph">
+    <div class="pd"><span class="dd">31</span><span class="dw">Jue dic</span><span class="tt">11:00</span></div>
+    <div class="pt">
+      <div class="tags"><span class="tag fmt-car">Carrusel</span><span class="tag l-sol">Soluciones Legales</span><span class="code">C10</span></div>
+      <h3>¿Por qué regularizar un predio? Propósito 2027</h3>
+      <p class="hook"><b>Gancho</b>Propósito 2027: poner tu predio en regla.</p>
+      <p class="why"><b>Por qué este día</b>Jueves 31 por la mañana, antes de las celebraciones. Cierra el año con un propósito.</p>
+    </div>
+  </header>
+  <details>
+    <summary><span>Ver guion de carrusel</span></summary>
+    <div class="body">
+      <p class="meta">9 láminas. Una idea por lámina.</p><ol class="slides"><li><span class="n">01</span><div><b>Propósito 2027: poner tu predio en regla</b><p>Portada de fin de año. Fondo negro, detalle en teal.</p></div></li><li><span class="n">02</span><div><b>Una sola dinámica</b><p>CDMX y Edomex: mucha demanda y poco suelo.</p></div></li><li><span class="n">03</span><div><b>Con escritura vendes</b><p>Sin obstáculos.</p></div></li><li><span class="n">04</span><div><b>Con escritura heredas</b><p>Sin conflictos.</p></div></li><li><span class="n">05</span><div><b>Con escritura financias</b><p>Puedes usarla como garantía.</p></div></li><li><span class="n">06</span><div><b>Con escritura accedes a servicios</b><p>Y a infraestructura formal.</p></div></li><li><span class="n">07</span><div><b>No regularizar cuesta</b><p>Hay incertidumbre y riesgo legal. El entorno es menos permisivo con la informalidad.</p></div></li><li><span class="n">08</span><div><b>Primer paso: el dictamen</b><p>Revisión jurídica, arquitectónica, financiera y comercial. Primero dictaminamos.</p></div></li><li class="last"><span class="n">09</span><div><b>Cierre</b><p>Logo, eslogan LA LLAVE DE TU FUTURO y llamado: Empieza 2027 con tu dictamen de regularización. WhatsApp 55 7100 0623 · @altaltiumrealestates</p></div></li></ol>
+      <div class="cap">
+        <p><b>Caption sugerido</b><span class="captext">Cerramos 2026 con un propósito: patrimonio en regla. 🔑 Feliz 2027 de parte de Altaltium. Soluciones Legales: 55 7100 0623.</span></p>
+        <p><b>Hashtags</b><span class="captext">#Altaltium #LaLlaveDeTuFuturo #BienesRaices #CDMX #Regularización #SolucionesLegales #FelizAño2027</span></p>
+        <button type="button" class="copy" data-copy>Copiar caption y hashtags</button>
+      </div>
+      <p class="flag"><b>Validar</b>El artículo dice que los trámites son «más ágiles». Valida esa frase con el área legal o quítala.</p>
+      <p class="srch"><b>Fuentes de la pieza</b></p>
+      <ul class="srcs"><li><a href="https://noticias.altaltium.com/articulo/por-que-regularizar-un-predio" target="_blank" rel="noopener">Artículo base: ¿Por qué regularizar un predio?</a> (20 jul 2026)</li></ul>
+    </div>
+  </details>
+</article>
+  </div>
+</section>
+
+<section id="temas">
+  <div class="wrap">
+    <div class="sh"><span class="no">03</span><h2>5 temas en tendencia para los reels</h2></div>
+    <p class="lead">Temas con datos de 2026. Cada uno une una línea de negocio.</p>
+    <div class="topics"><article class="topic"><div class="tn">1</div><div><h3>Mel Gibson y sus casas en Veracruz</h3><p class="tmeta"><span class="tag l-sol">Soluciones Legales</span> R1 · jue 3 dic</p><ul class="data"><li>El huracán Stan (2005) dejó a familias sin casa en Veracruz.</li><li>Gibson donó medio millón de dólares. El gobierno estatal sumó 154 millones de pesos.</li><li>Se proyectaron 366 viviendas. Las primeras 47 se inauguraron el 27 jun 2008.</li><li>La colonia Mel Gibson está en San Andrés Tuxtla.</li><li>Lo más reciente: su hijo, en Tepoztlán, Morelos (30 nov 2026). Un puente sin permisos fue suspendido.</li></ul><p class="angle"><b>Ángulo Altaltium</b>Soluciones Legales: toda casa necesita escritura y registro.</p><details class="mini"><summary>Fuentes</summary><ul class="srcs"><li><a href="https://lasillarota.com/veracruz/vida/2025/8/6/mel-gibson-tiene-una-colonia-con-su-nombre-en-veracruz-esta-es-la-razon-549024.html" target="_blank" rel="noopener">La Silla Rota, 6 ago 2025: por qué hay una colonia Mel Gibson en Veracruz</a></li><li><a href="https://www.noroeste.com.mx/entretenimiento/espectaculos/apoya-mel-gibson-a-damnificados-mexicanos-KANO100820" target="_blank" rel="noopener">Noroeste (EFE): casas para damnificados con donación de Mel Gibson</a></li><li><a href="https://www.lajornadamorelos.mx/municipios/frenan-construccion-del-hijo-de-mel-gibson-por-falta-de-permisos-en-tepoztlan/" target="_blank" rel="noopener">La Jornada Morelos, 30 nov 2026: frenan obra del hijo de Mel Gibson en Tepoztlán</a></li></ul></details></div></article><article class="topic"><div class="tn">2</div><div><h3>Tope a las rentas en CDMX</h3><p class="tmeta"><span class="tag l-res">Residencial</span> R2 · jue 10 dic</p><ul class="data"><li>La Corte validó en febrero de 2026 el tope: la inflación del año anterior.</li><li>Para 2026 es 3.69%. Una renta de $20,000 sube, como máximo, $738.</li><li>Siguen pendientes el registro digital y una iniciativa con multas de más de $46 mil.</li></ul><p class="angle"><b>Ángulo Altaltium</b>Residencial: contrato claro y renta justa.</p><details class="mini"><summary>Fuentes</summary><ul class="srcs"><li><a href="https://expansion.mx/finanzas-personales/2026/02/19/tope-aumento-de-renta-cdmx-cuanto-es-como-calcularlo" target="_blank" rel="noopener">Expansión, 19 feb 2026: tope al aumento de renta en CDMX</a></li><li><a href="https://www.elimparcial.com/dinero/2026/02/19/suprema-corte-de-justicia-establece-un-tope-al-aumento-anual-de-renta-en-cdmx/" target="_blank" rel="noopener">El Imparcial, 19 feb 2026: la SCJN fija el tope anual de renta</a></li><li><a href="https://grupoanimal.mx/estados/cdmx-frena-aumento-rentas-multas-arrendadores" target="_blank" rel="noopener">Grupo Animal, 15 oct 2026: iniciativa con multas por rebasar el tope</a></li></ul></details></div></article><article class="topic"><div class="tn">3</div><div><h3>Aguinaldo, hipotecas e Infonavit</h3><p class="tmeta"><span class="tag l-res">Residencial</span> R3 · jue 17 dic</p><ul class="data"><li>Infonavit: tasas desde 3.69%. Banca privada: desde 8.8%.</li><li>Tope del crédito tradicional de Infonavit: $2.935 millones.</li><li>Banxico pausó sus recortes en 2026. Las hipotecas no bajan rápido.</li></ul><p class="angle"><b>Ángulo Altaltium</b>Residencial y Micro Inversiones: usar el aguinaldo con estrategia.</p><details class="mini"><summary>Fuentes</summary><ul class="srcs"><li><a href="https://www.jornada.com.mx/2026/11/22/edito" target="_blank" rel="noopener">La Jornada, 22 nov 2026: tasas de Infonavit frente a la banca</a></li><li><a href="https://www.foxsports.com.mx/2026/05/27/infonavit-como-y-cuanto-dinero-te-presta-en-2026-requisitos-monto-maximo-plazos-y-cuotas" target="_blank" rel="noopener">Fox Sports, 27 may 2026: monto máximo del crédito Infonavit</a></li><li><a href="https://www.liderempresarial.com/banxico-mantiene-la-tasa-como-afecta-a-tu-credito-y-ahorro/" target="_blank" rel="noopener">Líder Empresarial: Banxico mantiene la tasa en 6.50%</a></li></ul></details></div></article><article class="topic"><div class="tn">4</div><div><h3>Wrap 2026: el año y lo que viene</h3><p class="tmeta"><span class="tag l-res">Residencial</span> R4 · mar 22 dic</p><ul class="data"><li>Precios +7.9% en el primer semestre. Vivienda económica +10%.</li><li>El Mundial fue acelerador de tendencias, no detonador.</li><li>Fitch prevé +6% a 8% en 2027. El crédito podría reactivarse.</li><li>BBVA Research: 2027 depende de que los proyectos se vuelvan vivienda terminada.</li></ul><p class="angle"><b>Ángulo Altaltium</b>Residencial: decidir con datos.</p><details class="mini"><summary>Fuentes</summary><ul class="srcs"><li><a href="https://forbes.com.mx/?p=1433411" target="_blank" rel="noopener">Forbes México: mercado hipotecario y precios SHF en 2026</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2358" target="_blank" rel="noopener">CMIC / Reporte Indigo, 26 jun 2026: el Mundial acelera tendencias en la CDMX</a></li><li><a href="https://expansion.mx/inmobiliario/2025/12/10/vivienda-mexico-no-bajara-precio-2026" target="_blank" rel="noopener">Expansión, 10 dic 2025: Fitch prevé alza de 6% a 8% en 2027</a></li><li><a href="https://www.bbvaresearch.com/publicaciones/mexico-situacion-inmobiliaria-segundo-semestre-2026/" target="_blank" rel="noopener">BBVA Research: Situación Inmobiliaria México, 2S 2026</a></li></ul></details></div></article><article class="topic"><div class="tn">5</div><div><h3>5 consejos para invertir en 2027</h3><p class="tmeta"><span class="tag l-res">Residencial</span> R5 · dom 27 dic</p><ul class="data"><li>Zonas con infraestructura: GAM +72.7% y Iztapalapa +59.8% en cinco años.</li><li>Rendimiento por renta en CDMX: cerca de 7.62% anual.</li><li>Hipotecas: banca desde 8.8%, Infonavit desde 3.69%.</li><li>Fraudes: 1,065 reportes de 2020 a 2026.</li></ul><p class="angle"><b>Ángulo Altaltium</b>Residencial, RENOVA y Soluciones Legales: sin promesas, con estrategia.</p><details class="mini"><summary>Fuentes</summary><ul class="srcs"><li><a href="https://politica.expansion.mx/cdmx/2026/10/17/el-cablebus-y-las-utopias-transforman-valor-de-la-vivienda" target="_blank" rel="noopener">Expansión, 17 oct 2026: el Cablebús y las Utopías transforman el valor de la vivienda</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2361" target="_blank" rel="noopener">CMIC / La Prensa, 29 jun 2026: CDMX lidera la rentabilidad con 7.62% anual</a></li><li><a href="https://www.excelsior.com.mx/ciudad-de-mexico/delitos-patrimoniales-recomendaciones-evitar-fraudes" target="_blank" rel="noopener">Excélsior: 1,065 reportes de fraude inmobiliario entre 2020 y 2026</a></li></ul></details></div></article></div>
+    <h4>Tema de reserva</h4>
+    <ul class="plain"><li><b>Fraudes inmobiliarios.</b> Ya lo cubre el carrusel C3. Sirve como reel extra.</li><li><b>Vivienda usada y poca oferta nueva.</b> RENOVA. Datos: 72 proyectos contra 100 por trimestre y 63% de créditos para vivienda usada.</li><li><b>Vivienda para el Bienestar.</b> En junio, la CDMX iba en 1% de avance. En octubre, el país iba en 43%. Actualiza antes de usarlo.</li></ul>
+  </div>
+</section>
+
+<section id="articulos">
+  <div class="wrap">
+    <div class="sh"><span class="no">04</span><h2>Artículos del blog</h2></div>
+    <p class="lead">16 artículos. 10 vigentes: 9 en carruseles y 1 de reserva. 6 descartados por estar desactualizados.</p>
+    <div class="tablewrap"><table><thead><tr><th>Artículo elegible</th><th>Publicado</th><th>Pieza</th></tr></thead><tbody><tr><td><a href="https://noticias.altaltium.com/articulo/comprar-vivienda-en-la-cdmx-en-2026-entre-precios-record-y-acceso-limitado" target="_blank" rel="noopener">Comprar vivienda en la CDMX en 2026: entre precios récord y acceso limitado</a></td><td>20 jul 2026</td><td><a href="#p02">C1 · 4 dic</a></td></tr><tr><td><a href="https://noticias.altaltium.com/articulo/la-tierra-siempre-gana-valor-los-factores-que-definen-la-verdadera-plusvalia-en-la-cdmx" target="_blank" rel="noopener">¿La tierra siempre gana valor? Los factores que definen la verdadera plusvalía en la CDMX</a></td><td>17 ago 2026</td><td><a href="#p03">C2 · 6 dic</a></td></tr><tr><td><a href="https://noticias.altaltium.com/articulo/la-epidemia-de-fraudes-inmobiliarios-en-la-cdmx-como-identificar-y-blindarse-ante-empresas-apocrifas" target="_blank" rel="noopener">La epidemia de fraudes inmobiliarios en la CDMX: cómo identificar y blindarse ante empresas apócrifas</a></td><td>4 sep 2026</td><td><a href="#p04">C3 · 8 dic</a></td></tr><tr><td><a href="https://noticias.altaltium.com/articulo/despojo-e-invasion-de-inmuebles-el-riesgo-patrimonial-que-crece-en-el-valle-de-mexico-durante-2026" target="_blank" rel="noopener">Despojo e invasión de inmuebles: el riesgo patrimonial que crece en el Valle de México durante 2026</a></td><td>24 ago 2026</td><td><a href="#p07">C5 · 13 dic</a></td></tr><tr><td><a href="https://noticias.altaltium.com/articulo/la-mejor-defensa-de-tu-patrimonio-en-2026-regularizar-antes-de-que-sea-demasiado-tarde" target="_blank" rel="noopener">La mejor defensa de tu patrimonio en 2026: regularizar antes de que sea demasiado tarde</a></td><td>20 jul 2026</td><td><a href="#p08">C6 · 15 dic</a></td></tr><tr><td><a href="https://noticias.altaltium.com/articulo/crowdfunding-inmobiliario-la-nueva-puerta-al-mercado-de-los-bienes-raices" target="_blank" rel="noopener">Crowdfunding inmobiliario: la nueva puerta al mercado de los bienes raíces</a></td><td>24 ago 2026</td><td><a href="#p10">C7 · 18 dic</a></td></tr><tr><td><a href="https://noticias.altaltium.com/articulo/recuperaciones-inmobiliarias-acceso-mas-barato-pero-con-riesgos-que-exigen-estrategia" target="_blank" rel="noopener">Recuperaciones inmobiliarias: acceso más barato, pero con riesgos que exigen estrategia</a></td><td>20 jul 2026</td><td><a href="#p11">C8 · 21 dic</a></td></tr><tr><td><a href="https://noticias.altaltium.com/articulo/recuperaciones-bancarias-bajo-la-lupa-como-identificar-oportunidades-reales-y-evitar-fraudes-en-un-mercado-de-alta-exigencia" target="_blank" rel="noopener">Recuperaciones bancarias bajo la lupa: cómo identificar oportunidades reales y evitar fraudes</a></td><td>20 jul 2026</td><td><a href="#p14">C9 · 29 dic</a></td></tr><tr><td><a href="https://noticias.altaltium.com/articulo/por-que-regularizar-un-predio" target="_blank" rel="noopener">¿Por qué regularizar un predio?</a></td><td>20 jul 2026</td><td><a href="#p15">C10 · 31 dic</a></td></tr><tr><td><a href="https://noticias.altaltium.com/articulo/vivienda-en-la-cdmx-el-modelo-tradicional-que-se-aleja-de-los-jovenes" target="_blank" rel="noopener">Vivienda en la CDMX: el modelo tradicional que se aleja de los jóvenes</a></td><td>20 jul 2026</td><td>Reserva. Su lugar lo tomó el Festival (C4).</td></tr></tbody></table></div>
+    <div class="tablewrap"><table class="bad"><thead><tr><th>Artículo descartado</th><th>Publicado</th><th>Motivo</th></tr></thead><tbody><tr><td>Mundial 2026 y recuperaciones bancarias: la oportunidad inmobiliaria que pocos están observando</td><td>20 jul 2026</td><td>Habla del Mundial como algo por venir. Terminó el 19 de julio de 2026.</td></tr><tr><td>Mundial 2026: las zonas inmobiliarias que ganan hoy y las que liderarán la plusvalía mañana</td><td>20 jul 2026</td><td>Habla del torneo como algo inminente.</td></tr><tr><td>Mundial 2026 y el mercado de rentas en la CDMX: ¿oportunidad de negocio o reconfiguración inmobiliaria?</td><td>20 jul 2026</td><td>Analiza el torneo mientras ocurría. Ya es un tema pasado.</td></tr><tr><td>Flipping inmobiliario post-Mundial: la estrategia silenciosa para maximizar plusvalías en la CDMX</td><td>20 jul 2026</td><td>Sus predicciones dependen de «tras el torneo». Se puede recuperar como «Flipping 2027» si se reescribe.</td></tr><tr><td>Crowdfunding inmobiliario en la Ciudad de México: por qué Reforma y Lindavista se perfilan como dos de las zonas más atractivas para invertir en 2026</td><td>22 jul 2026</td><td>Su tesis es «invertir en 2026», un año que ya termina. No trae cifras.</td></tr><tr><td>Cuando el negocio inmobiliario cruza la línea: corrupción, despojo y blindaje patrimonial en la CDMX</td><td>22 jul 2026</td><td>Depende del estado de un caso en curso. Hay que verificarlo antes de usarlo.</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<section id="validar">
+  <div class="wrap">
+    <div class="sh"><span class="no">05</span><h2>Antes de publicar</h2></div>
+    <p class="lead">Puntos por confirmar.</p>
+    <ul class="plain"><li>Tope a rentas (R2): las fuentes no coinciden. ¿Aplica a todos los contratos o solo a los de 3 años o más? Que Despacho Palma y Asociados lo confirme antes del 10 dic.</li><li>Mel Gibson (R1): las cifras de las casas cambian según la fuente. Confirma antes de grabar. No hallé un caso reciente en Veracruz. Lo reciente es en Tepoztlán, Morelos.</li><li>Banxico (R3): confirma la tasa vigente el día de grabar.</li><li>Wrap y consejos (R4 y R5): confirma las cifras al grabar. El pronóstico de Fitch es de dic 2025. No es asesoría financiera ni promete rendimientos.</li><li>Festival Patrimonial (C4): completa con fotos y datos reales del evento.</li><li>Cifras sin fuente en los artículos: precios de $3.9 a $5 millones, «9 veces» y 80,000 viviendas (comprar en CDMX), límite de $14.2 millones (crowdfunding) y 20% a 60% sin fecha (recuperaciones). No se usaron como dato duro.</li><li>Despojo (C5): cifras con corte a abril de 2026. Actualiza si hay otro corte.</li><li>Varios artículos muestran cambios del 21 oct 2026 sin detalle. Confirma que el texto publicado es el vigente.</li><li>Visuales: capturas simuladas, ilustraciones y fotos propias. Sin logos de terceros ni de Spotify.</li><li>Inversión (R3, R5 y C7): sin rendimientos prometidos.</li></ul>
+  </div>
+</section>
+
+<section id="fuentes">
+  <div class="wrap">
+    <div class="sh"><span class="no">06</span><h2>Fuentes consultadas</h2></div>
+    <ul class="srcs"><li><a href="https://lasillarota.com/veracruz/vida/2025/8/6/mel-gibson-tiene-una-colonia-con-su-nombre-en-veracruz-esta-es-la-razon-549024.html" target="_blank" rel="noopener">La Silla Rota, 6 ago 2025: por qué hay una colonia Mel Gibson en Veracruz</a></li><li><a href="https://www.noroeste.com.mx/entretenimiento/espectaculos/apoya-mel-gibson-a-damnificados-mexicanos-KANO100820" target="_blank" rel="noopener">Noroeste (EFE): casas para damnificados con donación de Mel Gibson</a></li><li><a href="https://imagendeveracruz.mx/veracruz/en-veracruz-hay-una-colonia-llamada-mel-gibson/50403312" target="_blank" rel="noopener">Imagen de Veracruz: la historia de la colonia Mel Gibson</a></li><li><a href="https://www.posta.com.mx/cdmx/cdmx-tiene-la-vivienda-mas-cara-de-mexico-y-esta-es-la-diferencia/vl2231032" target="_blank" rel="noopener">Posta: precio por m² en CDMX según Inbaprevi de Banorte (jun 2026)</a></li><li><a href="https://www.unotv.com/nacional/donde-mas-caro-comprar-casa-mexico-cdmx-alcanza-4-millones-pesos-2026/" target="_blank" rel="noopener">UnoTV: índice SHF, precios +7.9% en el primer semestre de 2026</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2389" target="_blank" rel="noopener">CMIC / El Economista, 10 jul 2026: 72 proyectos nuevos en el 1T 2026</a></li><li><a href="https://www.cronista.com/mexico/finanzas-economia/la-cdmx-se-queda-sin-depas-nuevos-escasez-de-vivienda-dispara-las-rentas-hasta-un-20/" target="_blank" rel="noopener">El Cronista: inventario de 18,800 unidades en la CDMX</a></li><li><a href="https://www.jornada.com.mx/2026/11/22/edito" target="_blank" rel="noopener">La Jornada, 22 nov 2026: tasas de Infonavit frente a la banca</a></li><li><a href="https://www.excelsior.com.mx/ciudad-de-mexico/delitos-patrimoniales-recomendaciones-evitar-fraudes" target="_blank" rel="noopener">Excélsior: 1,065 reportes de fraude inmobiliario entre 2020 y 2026</a></li><li><a href="https://www.excelsior.com.mx/ciudad-de-mexico/suman-27-denuncias-por-rentas-fantasma-cdmx" target="_blank" rel="noopener">Excélsior: denuncias por rentas fantasma en la CDMX</a></li><li><a href="https://www.publimetro.com.mx/noticias/2026/11/05/fraudes-inmobiliarios-en-cdmx-alertan-por-falsos-anuncios-de-renta-y-robo-de-depositos/" target="_blank" rel="noopener">Publimetro, 5 nov 2026: falsos anuncios de renta y dónde denunciar</a></li><li><a href="https://www.razon.com.mx/ciudad/2026/07/08/detectan-a-59-empresas-y-personas-relacionadas-a-los-fraudes-inmobiliarios/" target="_blank" rel="noopener">La Razón, 8 jul 2026: 59 empresas y personas ligadas a fraudes inmobiliarios</a></li><li><a href="https://expansion.mx/finanzas-personales/2026/02/19/tope-aumento-de-renta-cdmx-cuanto-es-como-calcularlo" target="_blank" rel="noopener">Expansión, 19 feb 2026: tope al aumento de renta en CDMX</a></li><li><a href="https://www.elimparcial.com/dinero/2026/02/19/suprema-corte-de-justicia-establece-un-tope-al-aumento-anual-de-renta-en-cdmx/" target="_blank" rel="noopener">El Imparcial, 19 feb 2026: la SCJN fija el tope anual de renta</a></li><li><a href="https://www.nmas.com.mx/economia/rentas-en-cdmx-por-los-cielos-tendran-tope-con-esta-condicion-clave-inflacion/" target="_blank" rel="noopener">N+: el tope y la condición del contrato de tres años o más</a></li><li><a href="https://grupoanimal.mx/estados/cdmx-frena-aumento-rentas-multas-arrendadores" target="_blank" rel="noopener">Grupo Animal, 15 oct 2026: iniciativa con multas por rebasar el tope</a></li><li><a href="https://www.record.com.mx/historia/infonavit-o-credito-bancario-que-conviene-mas-para-comprar-casa-en-2026-2026100704065223829" target="_blank" rel="noopener">Récord: Infonavit o crédito bancario en 2026</a></li><li><a href="https://www.foxsports.com.mx/2026/05/27/infonavit-como-y-cuanto-dinero-te-presta-en-2026-requisitos-monto-maximo-plazos-y-cuotas" target="_blank" rel="noopener">Fox Sports, 27 may 2026: monto máximo del crédito Infonavit</a></li><li><a href="https://www.liderempresarial.com/banxico-mantiene-la-tasa-como-afecta-a-tu-credito-y-ahorro/" target="_blank" rel="noopener">Líder Empresarial: Banxico mantiene la tasa en 6.50%</a></li><li><a href="https://www.elimparcial.com/dinero/2025/10/25/ofrecen-casas-de-remate-y-terminan-robandote-los-ahorros-alerta-profeco-por-fraudes-en-redes/" target="_blank" rel="noopener">El Imparcial: alerta de Profeco por falsos remates bancarios (oct 2025)</a></li><li><a href="https://forbes.com.mx/?p=1433411" target="_blank" rel="noopener">Forbes México: mercado hipotecario y precios SHF en 2026</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2358" target="_blank" rel="noopener">CMIC / Reporte Indigo, 26 jun 2026: el Mundial acelera tendencias en la CDMX</a></li><li><a href="https://expansion.mx/inmobiliario/2025/12/10/vivienda-mexico-no-bajara-precio-2026" target="_blank" rel="noopener">Expansión, 10 dic 2025: Fitch prevé alza de 6% a 8% en 2027</a></li><li><a href="https://www.bbvaresearch.com/publicaciones/mexico-situacion-inmobiliaria-segundo-semestre-2026/" target="_blank" rel="noopener">BBVA Research: Situación Inmobiliaria México, 2S 2026</a></li><li><a href="https://politica.expansion.mx/cdmx/2026/10/17/el-cablebus-y-las-utopias-transforman-valor-de-la-vivienda" target="_blank" rel="noopener">Expansión, 17 oct 2026: el Cablebús y las Utopías transforman el valor de la vivienda</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2361" target="_blank" rel="noopener">CMIC / La Prensa, 29 jun 2026: CDMX lidera la rentabilidad con 7.62% anual</a></li><li><a href="https://www.elfinanciero.com.mx/empresas/2025/11/20/mercado-inmobiliario-2025-vivienda-usada-crece-mas-rapido-que-la-nueva-y-acapara-creditos/" target="_blank" rel="noopener">El Financiero, 20 nov 2025: vivienda usada acapara 63.8% de los créditos</a></li><li><a href="https://www.lajornadamorelos.mx/municipios/frenan-construccion-del-hijo-de-mel-gibson-por-falta-de-permisos-en-tepoztlan/" target="_blank" rel="noopener">La Jornada Morelos, 30 nov 2026: frenan obra del hijo de Mel Gibson en Tepoztlán</a></li><li><a href="https://www.cmic.org.mx/sectores/vivienda/noticmic.cfm?selection=2337" target="_blank" rel="noopener">CMIC / El Economista, 17 jun 2026: avance de Vivienda para el Bienestar</a></li></ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap"><span class="sl">La llave de tu futuro</span><span>Altaltium Real Estate Solutions · WhatsApp 55 7100 0623 · @altaltiumrealestates</span></div>
+</footer>
+
+<script>
+(function(){
+  var pieces=[].slice.call(document.querySelectorAll('.piece'));
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  function openPiece(id,scroll){
+    var el=document.getElementById(id);
+    if(!el||!el.classList.contains('piece'))return;
+    if(el.hidden){setFilter('all');}
+    var d=el.querySelector('details'); if(d)d.open=true;
+    if(scroll)el.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  chips.forEach(function(c){c.addEventListener('click',function(ev){
+    ev.preventDefault();
+    var id=c.getAttribute('href').slice(1);
+    openPiece(id,true);
+    try{history.replaceState(null,'','#'+id);}catch(e){}
+  });});
+  window.addEventListener('hashchange',function(){openPiece(location.hash.slice(1),true);});
+  if(location.hash.length>1)openPiece(location.hash.slice(1),false);
+
+  var fbs=[].slice.call(document.querySelectorAll('[data-filter]'));
+  function setFilter(f){
+    fbs.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-filter')===f?'true':'false');});
+    pieces.forEach(function(p){p.hidden=!(f==='all'||p.getAttribute('data-fmt')===f);});
+    chips.forEach(function(c){c.hidden=!(f==='all'||c.getAttribute('data-fmt')===f);});
+  }
+  fbs.forEach(function(b){b.addEventListener('click',function(){setFilter(b.getAttribute('data-filter'));});});
+
+  document.getElementById('openAll').addEventListener('click',function(){
+    pieces.forEach(function(p){var d=p.querySelector('details');if(d&&!p.hidden)d.open=true;});
+  });
+  document.getElementById('closeAll').addEventListener('click',function(){
+    pieces.forEach(function(p){var d=p.querySelector('details');if(d)d.open=false;});
+  });
+
+  [].slice.call(document.querySelectorAll('[data-copy]')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var box=btn.parentNode;
+      var txt=[].slice.call(box.querySelectorAll('.captext')).map(function(n){return n.textContent;}).join('\n\n');
+      var orig=btn.textContent;
+      function done(ok){btn.textContent=ok?'Copiado':'Selecciona y copia el texto';setTimeout(function(){btn.textContent=orig;},1800);}
+      try{
+        navigator.clipboard.writeText(txt).then(function(){done(true);},function(){sel();});
+      }catch(e){sel();}
+      function sel(){
+        try{var r=document.createRange();r.selectNodeContents(box.querySelector('.captext'));var s=window.getSelection();s.removeAllRanges();s.addRange(r);}catch(e){}
+        done(false);
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
